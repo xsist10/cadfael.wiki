@@ -1,3 +1,3 @@
 # Checks
 
-[[Low Cardinality]]
+* [[Low Cardinality]]
