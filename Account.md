@@ -1,3 +1,4 @@
 # Checks
 
-* [[Placeholder]]
+* [[Account Not Connecting]]
+* [[Account Not Properly Closing Connections]]
