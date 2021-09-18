@@ -20,7 +20,7 @@ DROP TABLE t1_to_be_dropped;
 
 ## Considerations
 
-* This check only looks at the usage of a table since the database server was last run. If you ran this on a non-production environment, then you can probably ignore this check.
+This check only looks at the usage of a table since the database server was last run. If you ran this on a non-production environment, then you can probably ignore this check.
 
 ## External Resources
 
