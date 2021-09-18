@@ -8,7 +8,7 @@ An inefficient query is a query that takes significantly longer than it could wi
 
 It could be inefficient because it:
 * Examines a large number of rows to return quite a small set
-* Does a full table scan
+* Does a full table scan rather than using an index
 * Doesn't pick an index
 * Picks a [[Low Cardinality]] index
 * Does a full scan sort
