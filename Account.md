@@ -1,4 +1,4 @@
 # Checks
 
-* [[Account Not Connecting]]
-* [[Account Not Properly Closing Connections]]
+* [[Not Connecting]]
+* [[Not Properly Closing Connections]]
