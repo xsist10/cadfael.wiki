@@ -1,7 +1,7 @@
 
 ## Issue Type
 
-Housekeeping
+Operational
 
 ## Problem
 
