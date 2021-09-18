@@ -5,7 +5,7 @@ Operational
 
 ## Problem
 
-By examining the `performance_schema.table_io_waits_summary_by_index_usage` table, we can determine if a table has been used since the last server restart.
+By examining the `performance_schema.table_io_waits_summary_by_table` table, we can determine if a table has been used since the last server restart.
 
 ## Remediation
 
@@ -24,6 +24,6 @@ This check only looks at the usage of a table since the database server was last
 
 ## External Resources
 
-* [MySQL Reference: performance_schema.table_io_waits_summary_by_index_usage](https://dev.mysql.com/doc/mysql-perfschema-excerpt/8.0/en/performance-schema-table-io-waits-summary-by-index-usage-table.html)
+* [MySQL Reference: performance_schema.table_io_waits_summary_by_table](https://dev.mysql.com/doc/mysql-perfschema-excerpt/5.6/en/performance-schema-table-io-waits-summary-by-table-table.html)
 * [MySQL 8.0 RENAME TABLE Statement](https://dev.mysql.com/doc/refman/8.0/en/rename-table.html)
 * [MySQL 8.0 DROP TABLE Statement](https://dev.mysql.com/doc/refman/8.0/en/drop-table.html)
