@@ -24,4 +24,4 @@ ALTER TABLE t1 ENGINE=InnoDB;
 ## External Resources
 
 * [MySQL 8.0 The end of MyISAM](https://www.percona.com/blog/2016/10/11/mysql-8-0-end-myisam/)
-* [MyISAM around 5x slower than InnoDB](https://dba.stackexchange.com/questions/267540/myisam-around-5x-slower-than-innodb
+* [MyISAM around 5x slower than InnoDB](https://dba.stackexchange.com/questions/267540/myisam-around-5x-slower-than-innodb)
