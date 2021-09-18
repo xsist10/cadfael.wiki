@@ -6,7 +6,7 @@ Design
 
 MySQL tables should have a PRIMARY KEY.
 
-Since you're probably using [InnoDB](preferred_engine), there are a bunch of reasons you'll want a PRIMARY KEY:
+Since you're probably using [InnoDB](https://dev.mysql.com/doc/refman/5.6/en/innodb-storage-engine.html), there are a bunch of reasons you'll want a PRIMARY KEY:
 
 * InnoDB uses a mechanism called clustered index. It’s the key that the database record gets stored against.
   If you have this value you can look up the memory location of your record.
