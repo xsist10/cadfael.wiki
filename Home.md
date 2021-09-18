@@ -11,5 +11,5 @@ While the tool provides a brief description of what the problem is and what you 
 * [[Index]]
 * [[Query]]
 * [[Schema]]
-* [[Tables]]
-* [[User]]
+* [[Table]]
+* [[Account]]
