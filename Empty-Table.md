@@ -20,11 +20,12 @@ DROP TABLE t1_to_be_dropped;
 
 ## Considerations
 
-This check takes extra steps to avoid flagging a table used as a queue.
+This check takes extra steps to identify if the table might be being used as a queue.
 * Checks the auto increment offset is greater than the expected starting point.
-* Checks if there is available free space in the table (which means that this table has had rows added and deleted). 
+* Checks if there is available free space (`DATA_FREE`) in the table (which means that this table has had rows added and deleted). 
 
 ## External Resources
 
 * [MySQL 8.0 RENAME TABLE Statement](https://dev.mysql.com/doc/refman/8.0/en/rename-table.html)
 * [MySQL 8.0 DROP TABLE Statement](https://dev.mysql.com/doc/refman/8.0/en/drop-table.html)
+* [MySQL 8.0 INFORMATION_SCHEMA.TABLES.DATA_FREE](https://dev.mysql.com/doc/refman/8.0/en/information-schema-tables-table.html)
