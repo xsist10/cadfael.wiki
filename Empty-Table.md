@@ -20,7 +20,7 @@ DROP TABLE t1_to_be_dropped;
 
 ## Considerations
 
-This check takes extra steps to identify if the table might be being used as a queue.
+This check takes extra steps to identify if the table has been used before and if it might be being used as a queue.
 * Checks the auto increment offset is greater than the expected starting point.
 * Checks if there is available free space (`DATA_FREE`) in the table (which means that this table has had rows added and deleted). 
 
