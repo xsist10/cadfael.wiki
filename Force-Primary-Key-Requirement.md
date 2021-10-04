@@ -26,5 +26,6 @@ sql_require_primary_key=ON
 ## External Resources
 
 * [MySQL Variables](https://dev.mysql.com/doc/mysqld-version-reference/en/options-variables.html)
+* [Option files](https://dev.mysql.com/doc/refman/8.0/en/option-files.html)
 * [Using system variables](https://dev.mysql.com/doc/refman/8.0/en/using-system-variables.html)
 * [Why Tables need a Primary Key in MariaDB and MySQL](https://vettabase.com/blog/why-tables-need-a-primary-key-in-mariadb-and-mysql/)
