@@ -4,7 +4,7 @@ Operational
 
 ## Problem
 
-You are running MySQL 8.0+ without the `sql_require_primary_key` variable enabled.
+You are running MySQL 8.0.13+ without the `sql_require_primary_key` variable enabled.
 
 Every table [[must have a Primary Key|Must Have Primary Key]], so it's better to enforce this at the database level.
 
