@@ -30,13 +30,13 @@ ALTER TABLE tab1
 
 * Column type size limitations
     - A `TINYTEXT` column can hold up to 255 bytes, so it can hold up to 85 3-byte or 63 4-byte characters.
-    - Suppose that you have a `TINYTEX`T column that uses `utf8mb3` but must contain more than 63 characters. You cannot convert it to `utf8mb4` unless you also change the data type to a longer type such as `TEXT`.
+    - Suppose that you have a `TINYTEXT` column that uses `utf8mb3` but must contain more than 63 characters. You cannot convert it to `utf8mb4` unless you also change the data type to a longer type such as `TEXT`.
 
 * Large column types
     * InnoDB has a max index length of 767 bytes (if it's using `COMPACT` or `REDUNDANT` row formats).
       Large text columns should already use sane [key prefixing](https://dev.mysql.com/doc/refman/8.0/en/create-index.html#create-index-column-prefixes). 
       * `utf8mb3` the index cannot exceed 255 characters (`INDEX col1(255)`):
-      * `utf8mb8` the index cannot exceed 191 characters (`INDEX col1(191)`):
+      * `utf8mb4` the index cannot exceed 191 characters (`INDEX col1(191)`):
     
 
 ## External Resources
