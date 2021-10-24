@@ -22,7 +22,7 @@ CREATE TABLE tab1 (
 
 ## Remediation
 
-When you run out of capacity, you will need to `ALTER` the column to a large size.
+Drop the offending index.
 
 ```sql
 ALTER TABLE tab1 DROP INDEX idx_name;
