@@ -4,9 +4,9 @@ Design
 
 ## Problem
 
-InnoDB has been the preferred database engine since MySQL 5.5 (2009).
+InnoDB has been the preferred database engine since MySQL 5.7 (2015).
 
-While MyISAM used to perform better in certain use cases, improvements to InnoDB in the last 10 years have negated them.
+While MyISAM used to perform better in certain use cases (reads for instance), improvements to InnoDB over the last years have negated them.
 
 ## Remediation
 
