@@ -20,6 +20,12 @@ CREATE TABLE tab1 (
 );
 ```
 
+You can manually check for redundant indexes by running:
+
+```sql
+SELECT * FROM sys.schema_redundant_indexes WHERE table_schema="<schema>";
+```
+
 ## Remediation
 
 Drop the offending index.
