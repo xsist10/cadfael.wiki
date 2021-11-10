@@ -27,7 +27,7 @@ ALTER TABLE t1 DROP COLUMN old_uuid_field;
 ALTER TABLE t1 RENAME COLUMN new_uuid_field old_uuid_field;
 ```
 
-You can still select the value from the database using the `BIN_TO_UUID` function:
+You can still select the value from the database in string form using the `BIN_TO_UUID` function:
 
 ```sql
 SELECT BIN_TO_UUID(uuid_field) FROM t1;
