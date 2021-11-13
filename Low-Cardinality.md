@@ -23,7 +23,7 @@ Create compound indexes that put high cardinality columns first (if you often qu
 
 ```sql
 ALTER TABLE tab1 DROP INDEX low_cardinality_index;
-ALTER TABLE tab1 ADD INDEX high_cardinalityr_index (high_cardinality_column, low_cardinality_column);
+ALTER TABLE tab1 ADD INDEX high_cardinality_index (high_cardinality_column, low_cardinality_column);
 ```
 
 ## External Resources
