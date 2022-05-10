@@ -6,6 +6,8 @@ Operational
 
 A query where an column that is an INDEX and used in the WHERE statement but is first modified by a function cannot use the INDEX.
 
+This applies to most modifiers like `DATE`, `TIME`, `CONCAT`, `+/- INTERVAL`.
+
 Example:
 ```sql
 # Assume joined is an INDEX
