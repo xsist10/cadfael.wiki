@@ -4,3 +4,4 @@
 * [[Reserved Keywords]]
 * [[Sane Auto Increment]]
 * [[UUID Storage]]
+* [[Low Cardinality Expensive Storage]]
