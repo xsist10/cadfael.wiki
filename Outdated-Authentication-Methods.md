@@ -27,4 +27,4 @@ ALTER USER 'user'@'localhost' IDENTIFIED WITH mysql_native_password BY 'new_temp
 * [Updating Old Authentication Protocol Passwords](https://dev.mysql.com/doc/workbench/en/wb-mysql-connections-secure-auth.html)
 * [Account Upgrades](https://dev.mysql.com/doc/refman/5.7/en/account-upgrades.html)
 * [System Variables: secure auth](https://dev.mysql.com/doc/refman/5.7/en/server-system-variables.html#sysvar_secure_auth)
-
+* [`caching_sha2_pluggable` for MySQL 8.0+](https://dev.mysql.com/doc/refman/8.0/en/caching-sha2-pluggable-authentication.html)
