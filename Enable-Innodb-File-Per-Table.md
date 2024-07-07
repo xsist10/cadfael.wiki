@@ -17,7 +17,7 @@ The recommendation is to enable it.
 You can either change the variable at runtime
 
 ```mysql
-SET innodb_file_per_table=ON
+SET GLOBAL innodb_file_per_table=ON
 ```
 
 Or you can change the variable at startup by modifying your `my.cnf` configuration
