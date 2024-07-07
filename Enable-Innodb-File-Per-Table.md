@@ -4,7 +4,7 @@ Operational
 
 ## Problem
 
-You are running MySQL 8.0.13+ ([changelog](https://dev.mysql.com/doc/mysqld-version-reference/en/optvar-changes-8-0.html)) without the `innodb_file_per_table` variable enabled.
+You are running MySQL without the `innodb_file_per_table` variable enabled (set to `ON`).
 
 Not setting this can mean, especially for larger databases, that you could end up with a tables file exceeding what the operating system can manage. A file per table can also allow you to split it across devices if storage constraints become an issue. Additionally there are various write performance related disadvantaged of using a single file (depending on operating system/configurations).
 
