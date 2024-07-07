@@ -13,7 +13,7 @@ Every table [[must have a Primary Key|Must Have Primary Key]], so it's better to
 You can either change the variable at runtime
 
 ```mysql
-SET sql_require_primary_key=ON
+SET GLOBAL sql_require_primary_key=ON
 ```
 
 Or you can change the variable at startup by modifying your `my.cnf` configuration
