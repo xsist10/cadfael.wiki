@@ -10,7 +10,7 @@ Not setting this can mean, especially for larger databases, that you could end u
 
 There are a number of documented [advantages and disadvantages](https://dev.mysql.com/doc/refman/8.4/en/innodb-file-per-table-tablespaces.html) for enabling this feature.
 
-The recommendation is to enable it.
+The recommendation is to enable it and it is enabled by default since MySQL 5.6.
 
 ## Remediation
 
