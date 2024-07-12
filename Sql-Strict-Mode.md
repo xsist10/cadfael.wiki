@@ -26,7 +26,7 @@ To see the current value, use:
 You can either change the variable at runtime
 
 ```mysql
-SET GLOBAL sql_mode=STRICT_ALL_TABLES,...
+SET GLOBAL sql_mode='STRICT_ALL_TABLES,...'
 ```
 
 Or you can change the variable at startup by modifying your `my.cnf` configuration
