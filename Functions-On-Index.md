@@ -15,11 +15,11 @@ Example:
 # This query checks if the user joined in the last month
 DESCRIBE SELECT * FROM users WHERE joined + INTERVAL 1 MONTH > NOW();
 
-+-------------+-------+-------+---------------+------------+---------+------+------+----------+--------------------------+
-| select_type | table | type  | possible_keys | key        | key_len | ref  | rows | filtered | Extra                    |
-+-------------+---------------+---------------+------------+---------+------+------+----------+--------------------------+
-| SIMPLE      | users | index | NULL          | idx_joined | 5       | NULL |   44 |   100.00 | Using where; Using index |
-+-------------+-------+-------+---------------+------------+---------+------+------+----------+--------------------------+
++-------------+-------+-------+---------------+------------+------+------+--------------------------+
+| select_type | table | type  | possible_keys | key        | ref  | rows | Extra                    |
++-------------+---------------+---------------+------------+------+------+--------------------------+
+| SIMPLE      | users | index | NULL          | idx_joined | NULL |   44 | Using where; Using index |
++-------------+-------+-------+---------------+------------+------+------+--------------------------+
 ```
 
 Because the `joined` field is modified before comparison, we cannot use the INDEX range functions for quick look-ups.
@@ -34,11 +34,11 @@ Example:
 ```sql
 DESCRIBE SELECT * FROM users WHERE joined > NOW() - INTERVAL 1 MONTH;
 
-+-------------+-------+-------+---------------+------------+---------+------+------+----------+--------------------------+
-| select_type | table | type  | possible_keys | key        | key_len | ref  | rows | filtered | Extra                    |
-+-------------+---------------+---------------+------------+---------+------+------+----------+--------------------------+
-| SIMPLE      | users | index | idx_created   | idx_joined | 5       | NULL |   12 |   100.00 | Using where; Using index |
-+-------------+-------+-------+---------------+------------+---------+------+------+----------+--------------------------+
++-------------+-------+-------+---------------+------------+------+------+--------------------------+
+| select_type | table | type  | possible_keys | key        | ref  | rows | Extra                    |
++-------------+---------------+---------------+------------+------+------+--------------------------+
+| SIMPLE      | users | index | idx_created   | idx_joined | NULL |   12 | Using where; Using index |
++-------------+-------+-------+---------------+------------+------+------+--------------------------+
 ```
 
 ## External Resources
