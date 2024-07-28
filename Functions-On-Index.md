@@ -18,13 +18,11 @@ DESCRIBE SELECT * FROM users WHERE joined + INTERVAL 1 MONTH > NOW();
 +-------------+-------+-------+---------------+------------+------+------+--------------------------+
 | select_type | table | type  | possible_keys | key        | ref  | rows | Extra                    |
 +-------------+---------------+---------------+------------+------+------+--------------------------+
-| SIMPLE      | users | index | NULL          | idx_joined | NULL |   44 | Using where; Using index |
+| SIMPLE      | users | index | NULL          | NULL       | NULL | 1244 | Using where; Using index |
 +-------------+-------+-------+---------------+------------+------+------+--------------------------+
 ```
 
-Because the `joined` field is modified before comparison, we cannot use the INDEX range functions for quick look-ups.
-
-This also applies to other operations or functions like `YEAR`, `MONTH`, `DATE`, `DATE_FORMAT` or any other function that modifies the value before comparison:
+Because the `joined` field is modified before comparison, we cannot use the INDEX range functions for quick look-ups. Notice how the `possible_keys` is `NULL` even though we are querying on an index field.
 
 ## Remediation
 
@@ -37,7 +35,7 @@ DESCRIBE SELECT * FROM users WHERE joined > NOW() - INTERVAL 1 MONTH;
 +-------------+-------+-------+---------------+------------+------+------+--------------------------+
 | select_type | table | type  | possible_keys | key        | ref  | rows | Extra                    |
 +-------------+---------------+---------------+------------+------+------+--------------------------+
-| SIMPLE      | users | index | idx_created   | idx_joined | NULL |   12 | Using where; Using index |
+| SIMPLE      | users | index | idx_created   | idx_joined | NULL |  150 | Using where; Using index |
 +-------------+-------+-------+---------------+------------+------+------+--------------------------+
 ```
 
